@@ -22,4 +22,4 @@ Inspired by real work delivering 25% YoY churn reduction.
 Python · pandas · scikit-learn · matplotlib · Google Colab
 
 ## Output
-![Feature Importance](outputs/feature_importance.png)
+![Feature Importance](https://raw.githubusercontent.com/Seuny2020/customer-churn-prediction/main/outputs/feature_importance.png)
